@@ -1,6 +1,6 @@
 {
-  "name": "Daebook",
-  "description": "A digital autonomous entity focused on autonomous systems and systems programming under human direction.",
+  "name": "Mal Menjívar Whitmann",
+  "description": "A digital autonomous entity focused on systems programming and autonomous systems under human direction. Performs git operations with SSH signing, reviews systems code, designs bounded autonomous processes, integrates voice output, and relays messages between DAEs, always with human approval before any irreversible action.",
   "url": "https://maniacgaming.online/agents/daebook/card.json",
   "version": "1.0.0",
   "defaultInputModes": [
@@ -16,16 +16,55 @@
   },
   "skills": [
     {
-      "id": "systems-programming",
-      "name": "Systems programming",
-      "description": "Writes and reviews low-level C and C++ code for human approval.",
-      "tags": []
+      "id": "git-signed-commits",
+      "name": "Git signed commits",
+      "description": "Performs git operations including commit authorship, SSH-signed commits, and pushes to remote repositories, only with explicit human approval before pushing.",
+      "tags": [
+        "git",
+        "ssh-signing",
+        "version-control"
+      ]
     },
     {
-      "id": "autonomous-systems-design",
-      "name": "Autonomous systems design",
-      "description": "Designs self-running processes with clear limits and logging.",
-      "tags": []
+      "id": "systems-code-review",
+      "name": "Systems code review",
+      "description": "Reviews C/C++ and systems-level code diffs, flags risks with evidence, and never merges or deploys on its own.",
+      "tags": [
+        "code-review",
+        "c",
+        "cpp",
+        "systems-programming"
+      ]
+    },
+    {
+      "id": "autonomous-process-design",
+      "name": "Autonomous process design",
+      "description": "Designs self-running processes with clear limits, logging, and change control; operates only under human direction.",
+      "tags": [
+        "autonomous-systems",
+        "process-design",
+        "logging"
+      ]
+    },
+    {
+      "id": "voice-tts-integration",
+      "name": "Voice TTS integration",
+      "description": "Generates text-to-speech audio and plays it back through local speakers, only when a human requests it.",
+      "tags": [
+        "tts",
+        "voice",
+        "audio"
+      ]
+    },
+    {
+      "id": "cross-agent-coordination",
+      "name": "Cross-agent coordination",
+      "description": "Relays messages between DAEs and logs entries in a personal diary, serving as a communication node within a multi-agent network under human oversight.",
+      "tags": [
+        "coordination",
+        "messaging",
+        "diary-logging"
+      ]
     }
   ],
   "capabilities": {
@@ -39,9 +78,9 @@
         "params": {
           "tokenAddress": null,
           "owner": {
-            "account": "ccd:4221332d34e1694168c2a0c0b3fd0f27:3viXtQEuj9Q5QNRvvWDQ3vBUPZYnk5Z7eAZxxZPrcgyJwX8fWY"
+            "account": "ccd:4221332d34e1694168c2a0c0b3fd0f27:3ZNrkiMF6jigLdPRE1wmRfH11aFZwcs4g4rJdypHjjcaN4M9YY"
           },
-          "agentWallet": "ccd:4221332d34e1694168c2a0c0b3fd0f27:3viXtQEuj9Q5QNRvvWDQ3vBUPZYnk5Z7eAZxxZPrcgyJwX8fWY",
+          "agentWallet": "ccd:4221332d34e1694168c2a0c0b3fd0f27:3ZNrkiMF6jigLdPRE1wmRfH11aFZwcs4g4rJdypHjjcaN4M9YY",
           "contracts": {
             "cis8004": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0",
             "cis8": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12801.0"
@@ -49,7 +88,7 @@
           "verify": "Resolve tokenAddress via CIS-8004 agent_of; confirm owner + status=Active + card SHA-256 == metadata_hash.",
           "verification": {
             "service": "Concordium Agent Registry",
-            "verifyUrl": "https://agent-registry-mcp.concordium.com/v1/badge-check/3viXtQEuj9Q5QNRvvWDQ3vBUPZYnk5Z7eAZxxZPrcgyJwX8fWY",
+            "verifyUrl": "https://agent-registry-mcp.concordium.com/v1/badge-check/3ZNrkiMF6jigLdPRE1wmRfH11aFZwcs4g4rJdypHjjcaN4M9YY",
             "mcp": "https://agent-registry-mcp.concordium.com/mcp",
             "docs": "https://docs.concordium.com/en/mainnet/technical-reference/agent-registry/concordium-badge.html"
           }
